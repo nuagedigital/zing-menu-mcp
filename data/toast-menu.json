@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-29T03:27:48.700568+00:00",
+  "scrapedAt": "2026-11-30T03:54:35.765153+00:00",
   "locations": {
     "fremont": {
       "ok": true,
@@ -592,22 +592,13 @@
           "itemId": "4b30ad64-7a02-4fb6-9e5f-62092e8c9c80"
         },
         {
-          "name": "Crispy Chicken Salad Bowl",
-          "price": 17.99,
-          "description": "2 Crispy Tenders Served with Fresh Mixed Lettuce, Onion, Topped with Our Signature Zing Sauce And White Sauce",
-          "image": "https://d1w7312wesee68.cloudfront.net/DDwOqWbhROO2GIM6oSt3BHCRWgThZb3yjosMJHMohxc/resize:fit:1080:1080/plain/s3://toasttab/restaurants/restaurant-335346000000000000/menu/items/7/item-1600000002497922807_1793842880.png",
-          "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-crispy-chicken-salad-bowl_8198a74a-dbf3-4448-b15d-874e09bff322",
+          "name": "Beef Rice Platter",
+          "price": 16.99,
+          "description": "Served with 2 smash patty over fragrant rice drizzled with signature sauce, and paired with fresh coleslaw.",
+          "image": "https://d1w7312wesee68.cloudfront.net/WdiCKEiH6-ru7blAFCKEhTDbP4FcU-TZYXj4Gbh65Ps/resize:fit:1080:1080/plain/s3://toasttab/restaurants/restaurant-335346000000000000/menu/items/0/item-1600000003831606980_1793843181.png",
+          "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-beef-rice-platter_a503bf7e-58ed-40db-b9a3-05d71de491e4",
           "category": "Bowls",
-          "itemId": "8198a74a-dbf3-4448-b15d-874e09bff322"
-        },
-        {
-          "name": "Grilled Chicken Salad Bowl",
-          "price": 18.49,
-          "description": "2 Grilled Tenders Served With Fresh Mixed Lettuce, Onion, Topped With Our Signature Zing Sauces and White Sauce",
-          "image": "https://d1w7312wesee68.cloudfront.net/yC7psobz3EaRTKW9S31BBUM_a0Of9bCpPhbmUMtMq4w/resize:fit:1080:1080/plain/s3://toasttab/restaurants/restaurant-335346000000000000/menu/items/3/item-1600000003086826113_1793842923.png",
-          "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-grilled-chicken-salad-bowl_ff37a2f9-577b-43ff-8830-99ebfbc514fe",
-          "category": "Bowls",
-          "itemId": "ff37a2f9-577b-43ff-8830-99ebfbc514fe"
+          "itemId": "a503bf7e-58ed-40db-b9a3-05d71de491e4"
         },
         {
           "name": "SIDE OF FRAGRANT RICE",
@@ -619,15 +610,6 @@
           "itemId": "7a1b96c4-284f-47e0-bdbc-d0cf28d73aec"
         },
         {
-          "name": "Beef Rice Platter",
-          "price": 16.99,
-          "description": "Served with 2 smash patty over fragrant rice drizzled with signature sauce, and paired with fresh coleslaw.",
-          "image": "https://d1w7312wesee68.cloudfront.net/WdiCKEiH6-ru7blAFCKEhTDbP4FcU-TZYXj4Gbh65Ps/resize:fit:1080:1080/plain/s3://toasttab/restaurants/restaurant-335346000000000000/menu/items/0/item-1600000003831606980_1793843181.png",
-          "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-beef-rice-platter_a503bf7e-58ed-40db-b9a3-05d71de491e4",
-          "category": "Bowls",
-          "itemId": "a503bf7e-58ed-40db-b9a3-05d71de491e4"
-        },
-        {
           "name": "Veg Salad Bowl",
           "price": 14.49,
           "description": "Crispy Falafel Served with Fresh Mixed Lettuce, onion, topped with our signature sauces.",
@@ -635,6 +617,24 @@
           "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-veg-salad-bowl_45c7d3e3-6247-46ef-971a-bc7307d9342a",
           "category": "Bowls",
           "itemId": "45c7d3e3-6247-46ef-971a-bc7307d9342a"
+        },
+        {
+          "name": "Grilled Chicken Salad Bowl",
+          "price": 18.49,
+          "description": "2 Grilled Tenders Served With Fresh Mixed Lettuce, Onion, Topped With Our Signature Zing Sauces and White Sauce",
+          "image": "https://d1w7312wesee68.cloudfront.net/yC7psobz3EaRTKW9S31BBUM_a0Of9bCpPhbmUMtMq4w/resize:fit:1080:1080/plain/s3://toasttab/restaurants/restaurant-335346000000000000/menu/items/3/item-1600000003086826113_1793842923.png",
+          "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-grilled-chicken-salad-bowl_ff37a2f9-577b-43ff-8830-99ebfbc514fe",
+          "category": "Bowls",
+          "itemId": "ff37a2f9-577b-43ff-8830-99ebfbc514fe"
+        },
+        {
+          "name": "Crispy Chicken Salad Bowl",
+          "price": 17.99,
+          "description": "2 Crispy Tenders Served with Fresh Mixed Lettuce, Onion, Topped with Our Signature Zing Sauce And White Sauce",
+          "image": "https://d1w7312wesee68.cloudfront.net/DDwOqWbhROO2GIM6oSt3BHCRWgThZb3yjosMJHMohxc/resize:fit:1080:1080/plain/s3://toasttab/restaurants/restaurant-335346000000000000/menu/items/7/item-1600000002497922807_1793842880.png",
+          "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-crispy-chicken-salad-bowl_8198a74a-dbf3-4448-b15d-874e09bff322",
+          "category": "Bowls",
+          "itemId": "8198a74a-dbf3-4448-b15d-874e09bff322"
         },
         {
           "name": "Seasoned Fries",
@@ -646,15 +646,6 @@
           "itemId": "4e256018-9455-4324-8a83-bed9238a532d"
         },
         {
-          "name": "Coleslaw",
-          "price": 4.99,
-          "description": "",
-          "image": "https://d1w7312wesee68.cloudfront.net/3zIcG7-H8qrgGxc5YNl8sRTbnRGZjUh59OyrWzmG1Ws/resize:fit:1080:1080/plain/s3://toasttab/restaurants/restaurant-335346000000000000/menu/items/8/item-1600000002497924388_1793843645.png",
-          "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-coleslaw_f4d7605a-233e-491c-945a-148e218ae9b1",
-          "category": "Sides",
-          "itemId": "f4d7605a-233e-491c-945a-148e218ae9b1"
-        },
-        {
           "name": "Plain Fries",
           "price": 4.99,
           "description": "",
@@ -662,6 +653,15 @@
           "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-plain-fries_83a4e047-d09e-4d81-b816-77a6dfb575f7",
           "category": "Sides",
           "itemId": "83a4e047-d09e-4d81-b816-77a6dfb575f7"
+        },
+        {
+          "name": "Coleslaw",
+          "price": 4.99,
+          "description": "",
+          "image": "https://d1w7312wesee68.cloudfront.net/3zIcG7-H8qrgGxc5YNl8sRTbnRGZjUh59OyrWzmG1Ws/resize:fit:1080:1080/plain/s3://toasttab/restaurants/restaurant-335346000000000000/menu/items/8/item-1600000002497924388_1793843645.png",
+          "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-coleslaw_f4d7605a-233e-491c-945a-148e218ae9b1",
+          "category": "Sides",
+          "itemId": "f4d7605a-233e-491c-945a-148e218ae9b1"
         },
         {
           "name": "Loaded Chicken  Fries",
@@ -700,15 +700,6 @@
           "itemId": "b84eea10-42c8-4ab0-9616-b03897b76301"
         },
         {
-          "name": "Biscoff Milkshake",
-          "price": 8.99,
-          "description": "",
-          "image": "https://d1w7312wesee68.cloudfront.net/i3GIucuU_uI3ez7X-4fElh55zVr7CfAC8yufBYyJOyA/resize:fit:1080:1080/plain/s3://toasttab/menu_service/restaurants/8de19b59-da1f-4770-a319-1cc5d09edd21/MenuItem/2d9c4bab-c103-43a8-a0ef-8bad08ebf7f8.png",
-          "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-biscoff-milkshake_e9626519-5883-43fd-8980-4c83a5323d1c",
-          "category": "Milkshakes",
-          "itemId": "e9626519-5883-43fd-8980-4c83a5323d1c"
-        },
-        {
           "name": "Dubai Chocolate Milkshake",
           "price": 9.99,
           "description": "",
@@ -716,6 +707,15 @@
           "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-dubai-chocolate-milkshake_5f8e0a2a-aa11-47a8-8614-c91470240b3e",
           "category": "Milkshakes",
           "itemId": "5f8e0a2a-aa11-47a8-8614-c91470240b3e"
+        },
+        {
+          "name": "Biscoff Milkshake",
+          "price": 8.99,
+          "description": "",
+          "image": "https://d1w7312wesee68.cloudfront.net/i3GIucuU_uI3ez7X-4fElh55zVr7CfAC8yufBYyJOyA/resize:fit:1080:1080/plain/s3://toasttab/menu_service/restaurants/8de19b59-da1f-4770-a319-1cc5d09edd21/MenuItem/2d9c4bab-c103-43a8-a0ef-8bad08ebf7f8.png",
+          "url": "https://order.toasttab.com/online/zingsters-2-220-university-ave-b/item-biscoff-milkshake_e9626519-5883-43fd-8980-4c83a5323d1c",
+          "category": "Milkshakes",
+          "itemId": "e9626519-5883-43fd-8980-4c83a5323d1c"
         },
         {
           "name": "SODA Drink",
