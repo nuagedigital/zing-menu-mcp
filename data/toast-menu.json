@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-01T11:26:55.711175+00:00",
+  "scrapedAt": "2026-12-02T17:59:06.164665+00:00",
   "locations": {
     "fremont": {
       "ok": true,
@@ -673,7 +673,7 @@
           "itemId": "1be4042e-b077-4d1b-91f4-eb2a3deabe4e"
         },
         {
-          "name": "kids juice",
+          "name": "Kids Juice",
           "price": 2.99,
           "description": "",
           "image": "https://d1w7312wesee68.cloudfront.net/TrDUKh7va-yaaCP_BQfIzL8v8rmeOlMXtRH3EWsG1ZI/resize:fit:1080:1080/plain/s3://toasttab/restaurants/restaurant-335346000000000000/menu/items/0/item-1600000003422483040_1793850749.png",
@@ -978,18 +978,18 @@
           "itemId": "1345d197-3f8e-408d-bc11-e57e76682afd"
         },
         {
-          "name": "Combo Burger",
+          "name": "Chicken Smash Duo",
           "price": 12.99,
-          "description": "Combo of Chicken Slider & SINGLE Smash Burger, served with creamy coleslaw, pickles, cheese & Zing Sauce",
+          "description": "Single Chicken Slider & Single Smash Burger, served with creamy coleslaw, pickles, cheese & Zing Sauce",
           "image": "https://d1w7312wesee68.cloudfront.net/ei-UfU-o7GOhRs8JEv2_BT3FP4YH9rdEtmrcq9BSTyM/resize:fit:1080:1080/plain/s3://toasttab/menu_service/restaurants/30eccad0-d442-4829-b94a-4f390f7447ae/MenuItem/0889d122-f026-4edc-866d-4bc5092a276d.png",
           "url": "https://order.toasttab.com/online/zingsters-hayward/item-combo-burger_5023c3e5-bca6-4b18-a5f8-b75848098a8f",
           "category": "Burgers",
           "itemId": "5023c3e5-bca6-4b18-a5f8-b75848098a8f"
         },
         {
-          "name": "Combo Burger Meal",
+          "name": "Chicken Smash Duo Meal",
           "price": 17.49,
-          "description": "Combo of Chicken Slider & Single Smash Burger\r\n\r\nServed with creamy coleslaw, pickles, melted cheese, and Zing Sauce. Comes with a side of crispy fries and a refreshing drink.",
+          "description": "Single Chicken Slider & Single Smash Burger\n\nServed with creamy coleslaw, pickles, melted cheese, and Zing Sauce. Comes with a side of crispy fries and a refreshing drink.",
           "image": "https://d1w7312wesee68.cloudfront.net/OssSrzq5FewdIV9sjgJvld72eW7I7H1Tdq4QzDV2sYE/resize:fit:1080:1080/plain/s3://toasttab/menu_service/restaurants/30eccad0-d442-4829-b94a-4f390f7447ae/MenuItem/75564447-3f44-4f80-9418-300e42c570dd.png",
           "url": "https://order.toasttab.com/online/zingsters-hayward/item-combo-burger-meal_2c034413-d76a-416b-838a-67dbe990d683",
           "category": "Burgers",
